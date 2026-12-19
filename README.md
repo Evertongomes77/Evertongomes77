@@ -12,7 +12,7 @@ Atualmente, estou em busca de uma oportunidade de **estágio ou posição júnio
 <a href="https://www.linkedin.com/in/everton-gomes/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:evertongc709@gmail.com">
+<a href="evertongc709@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.instagram.com/_everton.gomes_/" target="_blank">
