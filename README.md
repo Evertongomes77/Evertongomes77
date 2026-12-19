@@ -18,6 +18,7 @@ Atualmente, estou em busca de uma oportunidade de **estágio ou posição júnio
 <a href="https://www.instagram.com/_everton.gomes_/" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
+
 <br/>
 ---
 ### 🤖 Linguagens e Tecnologias
@@ -32,4 +33,5 @@ Atualmente, estou em busca de uma oportunidade de **estágio ou posição júnio
 ## 📈 Atividade no GitHub
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Evertongomes77&bg_color=0d1117&color=ffffff&line=00ff88&point=00ff88&area=true&hide_border=true&custom_title=Minhas%20contribuições" width="100%" />
+
 
